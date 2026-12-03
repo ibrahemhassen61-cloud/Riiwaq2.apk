@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398716367595",
+    "project_id": "riwaq-265dd",
+    "storage_bucket": "riwaq-265dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398716367595:android:253fb774c7f4e52ff044ae",
+        "android_client_info": {
+          "package_name": "com.riwaq.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFvy53F7wAG3rvYkADUHAIE5ys0qngutc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
